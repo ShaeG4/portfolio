@@ -1,0 +1,117 @@
+ <!DOCTYPE html>
+        <html lang="en">    
+        <head>
+            <meta charset="UTF-8" />
+            <!-- Makes the site adjust properly on phones -->
+            <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+            <title>Shae's Amazing Portfolio</title>
+            <link rel="stylesheet" href="design.css" />
+            <script src="interaction.js"></script>
+        </head>
+        <footer class="site-footer">
+            <p>© <span id="year"> </span> Shae.</p>
+        </footer>
+        <body>
+            <!-- ===== HEADER ===== -->
+            <header class="site-header">
+                <nav class="nav">
+                    <div class="logo">Shae</div>
+        
+                    <!-- Hamburger button for mobile -->
+                    <button class="nav-toggle" aria-label="Toggle navigation">
+                        ☰
+                    </button>
+        
+                    <!-- Navigation links -->
+                    <ul class="nav-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </header>
+        
+            <!-- ===== MAIN CONTENT ===== -->
+            <main>
+                <!-- Home / Hero section -->
+                <section id="home" class="hero">
+                    <h1>About Me</h1>
+                    <p>
+                        Hi, I'm Shae. I am a student at Bournemouth University in my second year studying Software Engineering.
+                        I have experience using languages like JavaScript, CSS, Python, Pandas, and some React and HTML.
+                    </p>
+                    <a href="#projects" class="btn">See My Work</a>
+                </section>
+        
+                <!-- About section -->
+                <section id="about" class="section">
+                    <h2>About My Work</h2>
+                    <p class="section-intro">
+                        I enjoy developing interactive projects and learning new programming concepts. Below are a few projects that I’ve worked on.
+                    </p>
+                </section>
+        
+                <!-- Projects section -->
+                <section id="projects" class="section">
+                    <h2>Projects</h2>
+                    <p class="section-intro">
+                        A selection of projects that I've built. You can see more on my GitHub.
+                    </p>
+        
+                    <div class="project-grid">
+                        <!-- Project 1 -->
+                        <article class="project-card">
+                            <h3>Expense Tracker</h3>
+                            <p class="project-tech">Python</p>
+                            <p>
+                                I made an expense tracker that takes user input of how much money they have and spend.
+                                It stores their data in a CSV file for later access.
+                            </p>
+                            <div class="project-links">
+                                <a href="YOUR_GITHUB_LINK" target="_blank">GitHub Repo</a>
+                            </div>
+                        </article>
+        
+                        <!-- Project 2 -->
+                        <article class="project-card">
+                            <h3>Text To Speech</h3>
+                            <p class="project-tech">Python · Tkinter · pyttsx3</p>
+                            <p>
+                                This project converts text to speech. I explored this as an accessibility feature to
+                                better understand how voice-based systems work.
+                            </p>
+                            <div class="project-links">
+                                <a href="YOUR_GITHUB_LINK" target="_blank">GitHub Repo</a>
+                            </div>
+                        </article>
+        
+                        <!-- Project 3 -->
+                        <article class="project-card">
+                            <h3>Tic-Tac-Toe Game</h3>
+                            <p class="project-tech">HTML · CSS · JavaScript</p>
+                            <p>
+                                A web-based Tic-Tac-Toe game that records player wins and losses in a CSV file.
+                                This helped me learn logic building and DOM manipulation in JavaScript.
+                            </p>
+                            <div class="project-links">
+                                <a href="YOUR_GITHUB_LINK" target="_blank">GitHub Repo</a>
+                            </div>
+                        </article>
+        
+                        <!-- Project 4 -->
+                        <article class="project-card">
+                            <h3>React Group Project</h3>
+                            <p class="project-tech">React · JavaScript · HTML</p>
+                            <p>
+                                A group project from university where we used React to build a web application.
+                                It sparked my interest in front-end frameworks and teamwork.
+                            </p>
+                            <div class="project-links">
+                                <a href="YOUR_GITHUB_LINK" target="_blank">GitHub Repo</a>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+            </main>
+
